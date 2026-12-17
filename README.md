@@ -17,7 +17,7 @@
 | `SOURCE_URL` | https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt | Source URL |
 | `UPDATE_INTERVAL` | `1h` | Update interval (sleep NUMBER\[SUFFIX\]) |
 | `THREADS` | `10` | Number of threads |
-| `MAX_DELAY` | `750` | Maximum allowed delay (ms) |
+| `MAX_DELAY` | `500` | Maximum allowed delay (ms) |
 | `CHECK_URL` | `https://www.notion.so/robots.txt` | Proxy check URL to fetch |
 | `CHECK_INTERVAL` | `1` | Proxy check interval in seconds (0 = disabled) |
 | `CHECK_THRESHOLD` | `3` | Proxy check failures threshold |
@@ -49,7 +49,7 @@ Environment=HTTP_SLUG=
 Environment=SOURCE_URL=https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt
 Environment=UPDATE_INTERVAL=1h
 Environment=THREADS=10
-Environment=MAX_DELAY=750
+Environment=MAX_DELAY=500
 Environment=CHECK_URL=https://www.notion.so/robots.txt
 Environment=CHECK_INTERVAL=1
 Environment=CHECK_THRESHOLD=3
@@ -103,7 +103,7 @@ ExecStart=/usr/bin/podman run \
     -e SOURCE_URL=https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt \
     -e UPDATE_INTERVAL=1h \
     -e THREADS=10 \
-    -e MAX_DELAY=750 \
+    -e MAX_DELAY=500 \
     -e CHECK_URL=https://www.notion.so/robots.txt \
     -e CHECK_INTERVAL=1 \
     -e CHECK_THRESHOLD=3 \
